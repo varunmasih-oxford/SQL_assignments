@@ -29,7 +29,7 @@ sales records using MySQL built-in functions.
   2         `SUM()`     Calculates total\
   3         `AVG()`     Calculates average\
   4         `MIN()`     Finds minimum value\
-  5         `MAX()`     Finds maximum value\
+  5         `MAX()`     Finds maximum value
 
 ## 2. Business Scenario
 
