@@ -19,7 +19,7 @@ sales records using MySQL built-in functions.
   6         `RTRIM()`     Removes trailing spaces\
   7         `LEFT()`      Extracts characters from the left\
   8         `RIGHT()`     Extracts characters from the right\
-  9         `REPLACE()`   Replaces specific text\
+  9         `REPLACE()`   Replaces specific text
 
 ### B. Aggregate Functions
 
@@ -362,64 +362,3 @@ Generate a report containing:
 -   Last four digits of phone number.
 -   Email length.
 -   Customer name length.
-
-## 7. Final Mini Project: Retail Business Performance Analysis
-
-**Project requirement:** The company management wants a complete sales
-performance report.
-
-Prepare the following reports using the functions covered in this
-assignment.
-
-  Report      Business requirement
-  ----------- -------------------------------------------------
-  Report 1    Total company orders and revenue
-  Report 2    City-wise revenue performance
-  Report 3    Product-wise sales performance
-  Report 4    Category-wise sales performance
-  Report 5    Completed, Pending and Cancelled sales analysis
-  Report 6    Highest and lowest sales orders
-  Report 7    Average order value analysis
-  Report 8    Customer information cleaning
-  Report 9    Customer contact information report
-  Report 10   Overall management summary
-
-**Final deliverable:** Submit 10 SQL queries with their outputs.
-
-## 8. Important MySQL Concepts to Remember
-
-  Concept                 Example / purpose
-  ----------------------- --------------------------------
-  Filtering               `WHERE`
-  Grouping                `GROUP BY`
-  Sorting                 `ORDER BY`
-  Unique values           `DISTINCT`
-  Filtering groups        `HAVING`
-  Column naming           `AS`
-  Combining functions     Multiple functions in `SELECT`
-  Conditional filtering   `AND` / `OR`
-
-### Important Notes
-
-1.  `LENGTH()` returns bytes, not necessarily the number of characters.
-    For character count, MySQL also provides `CHAR_LENGTH()`.
-2.  `TRIM()` removes spaces from both ends by default, not spaces
-    between words.
-3.  `REPLACE()` performs a case-sensitive string match in MySQL.
-4.  Aggregate functions generally ignore `NULL` values, except
-    `COUNT(*)`, which counts rows.
-5.  Use `GROUP BY` when calculating aggregate results separately for
-    cities, products, categories, or order statuses.
-6.  In this dataset, `total_amount` is already provided. Use it for
-    order-value and revenue questions. Use `quantity * unit_price` when
-    you want to independently verify the order total.
-7.  The dataset is sample business data created for practice; it is not
-    a real company's confidential sales data.
-
-## 9. Suggested Learning Sequence
-
-1.  Complete Modules 1--6 for string manipulation and data cleaning.
-2.  Complete Modules 7--10 for business calculations.
-3.  Solve the combined business reports using multiple functions.
-4.  Finish the mini project and submit your SQL queries and result
-    screenshots.
