@@ -1,7 +1,6 @@
-# MySQL Practical Assignment: String and Aggregate Functions
+# String and Aggregate Functions
 
 **Project:** Sales and Customer Data Analysis\
-**Difficulty:** Beginner to Intermediate\
 **Scenario:** You are working as a Junior Data Analyst in a retail
 company. The company wants you to clean customer information and analyze
 sales records using MySQL built-in functions.
@@ -12,15 +11,15 @@ sales records using MySQL built-in functions.
 
   Sr. No.   Function      Purpose
   --------- ------------- -------------------------------------
-  1         `LENGTH()`    Returns string length in bytes
-  2         `UPPER()`     Converts text to uppercase
-  3         `LOWER()`     Converts text to lowercase
-  4         `TRIM()`      Removes leading and trailing spaces
-  5         `LTRIM()`     Removes leading spaces
-  6         `RTRIM()`     Removes trailing spaces
-  7         `LEFT()`      Extracts characters from the left
-  8         `RIGHT()`     Extracts characters from the right
-  9         `REPLACE()`   Replaces specific text
+  1         `LENGTH()`    Returns string length in bytes\
+  2         `UPPER()`     Converts text to uppercase\
+  3         `LOWER()`     Converts text to lowercase\
+  4         `TRIM()`      Removes leading and trailing spaces\
+  5         `LTRIM()`     Removes leading spaces\
+  6         `RTRIM()`     Removes trailing spaces\
+  7         `LEFT()`      Extracts characters from the left\
+  8         `RIGHT()`     Extracts characters from the right\
+  9         `REPLACE()`   Replaces specific text\
 
 ### B. Aggregate Functions
 
